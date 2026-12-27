@@ -1,0 +1,37 @@
+[project]
+name = "options"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "options-payoff",
+]
+
+[tool.uv.sources]
+options-payoff = { workspace = true }
+
+[tool.uv.workspace]
+members = [
+    "options_payoff",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # style errors
+    "W",   # whitespace warnings
+    "F",   # likely bugs, such as unused imports
+    "I",   # import order
+    "UP",  # outdated Python syntax
+    "B",   # common mistakes
+    "SIM", # code that could be simpler
+]
