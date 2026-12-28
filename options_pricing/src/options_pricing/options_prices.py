@@ -19,6 +19,11 @@ def calculate_d1_d2(
     time_to_expiry: float,
 ) -> tuple[float, float]:
 
+    if min(stock_price, strike_price, interest_rate, volatility, time_to_expiry) <= 0:
+        raise ValueError(
+            "the input parameters to this function must be greater than zero"
+        )
+
     d1 = (
         math.log(stock_price / strike_price)
         + (interest_rate + volatility**2 / 2) * time_to_expiry

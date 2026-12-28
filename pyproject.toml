@@ -6,7 +6,6 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "options-pricing",
-    "pydantic>=2.14.4",
 ]
 
 [tool.uv.sources]

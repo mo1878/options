@@ -5,11 +5,11 @@ A small Python tool for pricing equity options and measuring the risk of a portf
 ## Working now
 
 - Payoff at expiry for calls and puts
+- Black-Scholes prices for European calls and puts
+- Put-call parity checks
 
 ## Next
 
-- Black-Scholes prices for European calls and puts
-- Put-call parity checks
 - Greeks: delta, gamma, vega and theta
 - Implied volatility from market prices
 - Portfolio value and stress tests for share price and volatility moves
@@ -25,4 +25,4 @@ uv run pytest
 
 ## Limits
 
-The pricing will cover European options only, with constant volatility and no dividends.
+The pricing covers European options only, with constant volatility and no dividends.
