@@ -5,15 +5,16 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "options-payoff",
+    "options-pricing",
+    "pydantic>=2.14.4",
 ]
 
 [tool.uv.sources]
-options-payoff = { workspace = true }
+options-pricing = { workspace = true }
 
 [tool.uv.workspace]
 members = [
-    "options_payoff",
+    "options_pricing",
 ]
 
 [dependency-groups]
